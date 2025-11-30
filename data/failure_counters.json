@@ -1,0 +1,24 @@
+{
+  "application_generation": {
+    "total_failures": 1,
+    "by_agent": {
+      "ApplicationBuilder": 1
+    },
+    "by_error_type": {
+      "timeout": 1
+    },
+    "first_failure": "2025-11-21T14:11:25.361401",
+    "last_failure": "2025-11-21T14:11:25.361401"
+  },
+  "test_workflow": {
+    "total_failures": 1,
+    "by_agent": {
+      "TestAgent": 1
+    },
+    "by_error_type": {
+      "connection": 1
+    },
+    "first_failure": "2025-11-21T14:11:26.105590",
+    "last_failure": "2025-11-21T14:11:26.105590"
+  }
+}

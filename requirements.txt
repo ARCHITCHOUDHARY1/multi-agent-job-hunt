@@ -1,0 +1,68 @@
+# Core LangChain
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# LLM Providers
+langchain-groq
+langchain-huggingface
+
+# Graph & State Management
+langgraph
+langgraph-checkpoint
+langgraph-prebuilt
+
+# Monitoring
+langsmith>=0.1.17,<0.2.0
+
+# Vector Database
+chromadb
+
+# Relational Database (PostgreSQL + SQLite)
+sqlalchemy
+psycopg2-binary
+asyncpg
+alembic
+aiosqlite
+
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+
+# Validation
+pydantic
+pydantic-settings
+
+# Security
+python-jose[cryptography]  # JWT tokens
+passlib[bcrypt]  # Password hashing
+python-magic  # File type detection
+python-magic-bin; sys_platform == 'win32'  # Magic binary for Windows
+
+# UI Framework
+gradio
+
+# Configuration
+python-dotenv
+
+# Document Parsing
+pypdf2
+python-docx
+beautifulsoup4
+
+# Web Scraping
+google-search-results
+httpx[http2]
+
+# Async Support
+aiofiles
+
+
+# Background Task Processing
+celery[redis]
+redis
+flower  # Celery monitoring dashboard
+
+gunicorn

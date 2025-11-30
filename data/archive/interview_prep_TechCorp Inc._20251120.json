@@ -1,0 +1,99 @@
+{
+  "company_research": {
+    "about": "TechCorp Inc. is a leading technology company that specializes in developing innovative software solutions for various industries. With a strong focus on artificial intelligence and machine learning, the company has established itself as a pioneer in the tech industry.",
+    "recent_news": [
+      "TechCorp Inc. has recently launched a new AI-powered platform for healthcare providers.",
+      "The company has announced a partnership with a leading university to develop AI solutions for climate change."
+    ],
+    "culture": "TechCorp Inc. values innovation, teamwork, and continuous learning. The company encourages its employees to take risks, experiment with new ideas, and collaborate with each other to achieve common goals.",
+    "tech_stack": [
+      "Python",
+      "Java",
+      "C++",
+      "JavaScript",
+      "TensorFlow",
+      "PyTorch",
+      "scikit-learn"
+    ]
+  },
+  "technical_prep": {
+    "key_topics": [
+      "Machine Learning",
+      "Deep Learning",
+      "Artificial Intelligence",
+      "Data Structures and Algorithms",
+      "Software Design Patterns"
+    ],
+    "common_questions": [
+      "How do you approach a machine learning problem?",
+      "What is the difference between supervised and unsupervised learning?",
+      "How do you optimize the performance of a deep learning model?"
+    ],
+    "practice_problems": [
+      "Implement a binary search algorithm",
+      "Write a program to find the maximum value in a binary tree",
+      "Develop a simple neural network using PyTorch"
+    ],
+    "resources": [
+      "LeetCode",
+      "HackerRank",
+      "Coursera - Machine Learning course",
+      "Stanford University - CS231n: Convolutional Neural Networks for Visual Recognition"
+    ]
+  },
+  "behavioral_prep": {
+    "star_stories": [
+      "A time when you had to work with a difficult team member",
+      "A project where you had to overcome a significant technical challenge",
+      "A situation where you had to communicate complex technical ideas to a non-technical audience"
+    ],
+    "key_questions": [
+      "Tell me about yourself",
+      "Why do you want to work at TechCorp Inc.?",
+      "What are your strengths and weaknesses?"
+    ],
+    "talking_points": [
+      "My experience with machine learning and deep learning",
+      "My ability to work effectively in a team",
+      "My passion for innovation and continuous learning"
+    ]
+  },
+  "questions_to_ask": [
+    "What does a typical day look like for a software engineer at TechCorp Inc.?",
+    "How does the team collaborate on projects and share knowledge?",
+    "What are the growth opportunities for a software engineer at the company?",
+    "What are the biggest challenges facing the team or department right now?",
+    "How does the company approach professional development and continuing education?"
+  ],
+  "checklist": {
+    "before_interview": [
+      "Test your tech setup to ensure it is working properly",
+      "Review your resume and be prepared to talk about your experience and skills",
+      "Research the company and practice answering common interview questions"
+    ],
+    "during_interview": [
+      "Take notes on the conversation and any questions or topics that come up",
+      "Ask questions and engage with the interviewer",
+      "Be yourself and be honest about your experiences and qualifications"
+    ],
+    "after_interview": [
+      "Send a thank you email to the interviewer to express your gratitude and interest in the position",
+      "Follow up with the company to inquire about the status of your application",
+      "Review the conversation and identify areas for improvement for future interviews"
+    ]
+  },
+  "interview_details": {
+    "is_interview": true,
+    "company": "TechCorp Inc.",
+    "position": "Software Engineer",
+    "interview_date": "2025-11-25",
+    "interview_time": "10:00 AM PST",
+    "interview_type": "Video",
+    "interviewer_name": "Sarah Johnson",
+    "interviewer_email": null,
+    "location_or_link": "https://teams.microsoft.com/meet/abc123",
+    "additional_info": null,
+    "round_number": 1
+  },
+  "generated_at": "2025-11-20T23:36:49.138562"
+}

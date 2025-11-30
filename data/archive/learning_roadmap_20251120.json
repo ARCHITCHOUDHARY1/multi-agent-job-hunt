@@ -1,0 +1,581 @@
+{
+  "roadmap_title": "30-Day DSA & System Design Mastery",
+  "total_days": 30,
+  "difficulty": "Intermediate",
+  "daily_hours": 2,
+  "days": [
+    {
+      "day": 1,
+      "topic": "Arrays & Hashing Basics",
+      "focus": "Understand array operations and hash map usage",
+      "theory": [
+        "GeeksforGeeks Arrays Tutorial",
+        "NeetCode Arrays Introduction"
+      ],
+      "practice": [
+        "LeetCode #1 Two Sum",
+        "LeetCode #217 Contains Duplicate"
+      ],
+      "resources": [
+        "https://neetcode.io/roadmap",
+        "Striver A2Z Sheet - Arrays"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 3 easy array problems"
+    },
+    {
+      "day": 2,
+      "topic": "Arrays & Hashing Practice",
+      "focus": "Practice array and hash map problems",
+      "theory": [],
+      "practice": [
+        "LeetCode #118 Pascal's Triangle",
+        "LeetCode #66 Plus One"
+      ],
+      "resources": [
+        "Striver A2Z Sheet - Arrays",
+        "LeetCode Arrays Tag"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 5 easy array problems"
+    },
+    {
+      "day": 3,
+      "topic": "Strings Basics",
+      "focus": "Understand string operations and manipulation",
+      "theory": [
+        "GeeksforGeeks Strings Tutorial",
+        "NeetCode Strings Introduction"
+      ],
+      "practice": [
+        "LeetCode #14 Longest Common Prefix",
+        "LeetCode #28 Implement strStr()"
+      ],
+      "resources": [
+        "https://neetcode.io/roadmap",
+        "Striver A2Z Sheet - Strings"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 3 easy string problems"
+    },
+    {
+      "day": 4,
+      "topic": "Strings Practice",
+      "focus": "Practice string manipulation problems",
+      "theory": [],
+      "practice": [
+        "LeetCode #3 Longest Substring Without Repeating Characters",
+        "LeetCode #5 Longest Palindromic Substring"
+      ],
+      "resources": [
+        "Striver A2Z Sheet - Strings",
+        "LeetCode Strings Tag"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 5 easy string problems"
+    },
+    {
+      "day": 5,
+      "topic": "LinkedList Basics",
+      "focus": "Understand linked list operations and manipulation",
+      "theory": [
+        "GeeksforGeeks LinkedList Tutorial",
+        "NeetCode LinkedList Introduction"
+      ],
+      "practice": [
+        "LeetCode #21 Merge Two Sorted Lists",
+        "LeetCode #206 Reverse Linked List"
+      ],
+      "resources": [
+        "https://neetcode.io/roadmap",
+        "Striver A2Z Sheet - LinkedList"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 3 easy linked list problems"
+    },
+    {
+      "day": 6,
+      "topic": "LinkedList Practice",
+      "focus": "Practice linked list manipulation problems",
+      "theory": [],
+      "practice": [
+        "LeetCode #19 Remove Nth Node From End of List",
+        "LeetCode #24 Swap Nodes in Pairs"
+      ],
+      "resources": [
+        "Striver A2Z Sheet - LinkedList",
+        "LeetCode LinkedList Tag"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 5 easy linked list problems"
+    },
+    {
+      "day": 7,
+      "topic": "Trees Basics",
+      "focus": "Understand tree operations and manipulation",
+      "theory": [
+        "GeeksforGeeks Trees Tutorial",
+        "NeetCode Trees Introduction"
+      ],
+      "practice": [
+        "LeetCode #94 Binary Tree Inorder Traversal",
+        "LeetCode #144 Binary Tree Preorder Traversal"
+      ],
+      "resources": [
+        "https://neetcode.io/roadmap",
+        "Striver A2Z Sheet - Trees"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 3 easy tree problems"
+    },
+    {
+      "day": 8,
+      "topic": "Trees Practice",
+      "focus": "Practice tree manipulation problems",
+      "theory": [],
+      "practice": [
+        "LeetCode #98 Validate Binary Search Tree",
+        "LeetCode #100 Same Tree"
+      ],
+      "resources": [
+        "Striver A2Z Sheet - Trees",
+        "LeetCode Trees Tag"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 5 easy tree problems"
+    },
+    {
+      "day": 9,
+      "topic": "Graphs Basics",
+      "focus": "Understand graph operations and manipulation",
+      "theory": [
+        "GeeksforGeeks Graphs Tutorial",
+        "NeetCode Graphs Introduction"
+      ],
+      "practice": [
+        "LeetCode #133 Clone Graph",
+        "LeetCode #207 Course Schedule"
+      ],
+      "resources": [
+        "https://neetcode.io/roadmap",
+        "Striver A2Z Sheet - Graphs"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 3 easy graph problems"
+    },
+    {
+      "day": 10,
+      "topic": "Graphs Practice",
+      "focus": "Practice graph manipulation problems",
+      "theory": [],
+      "practice": [
+        "LeetCode #210 Course Schedule II",
+        "LeetCode #323 Number of Connected Components in an Undirected Graph"
+      ],
+      "resources": [
+        "Striver A2Z Sheet - Graphs",
+        "LeetCode Graphs Tag"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 5 easy graph problems"
+    },
+    {
+      "day": 11,
+      "topic": "System Design Introduction",
+      "focus": "Understand system design basics and principles",
+      "theory": [
+        "ByteByteGo System Design Introduction",
+        "Gaurav Sen System Design Basics"
+      ],
+      "practice": [],
+      "resources": [
+        "https://www.bytebytego.com/",
+        "https://www.gauravsen.com/"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Understand system design basics"
+    },
+    {
+      "day": 12,
+      "topic": "System Design Practice",
+      "focus": "Practice system design problems and case studies",
+      "theory": [],
+      "practice": [
+        "Design a chat application",
+        "Design a e-commerce platform"
+      ],
+      "resources": [
+        "ByteByteGo System Design Playlist",
+        "Gaurav Sen System Design Playlist"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Design a simple system"
+    },
+    {
+      "day": 13,
+      "topic": "Scalability and Trade-Offs",
+      "focus": "Understand scalability and trade-offs in system design",
+      "theory": [
+        "ByteByteGo Scalability and Trade-Offs",
+        "Gaurav Sen Scalability and Trade-Offs"
+      ],
+      "practice": [],
+      "resources": [
+        "https://www.bytebytego.com/",
+        "https://www.gauravsen.com/"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Understand scalability and trade-offs"
+    },
+    {
+      "day": 14,
+      "topic": "System Design Case Studies",
+      "focus": "Practice system design case studies and problems",
+      "theory": [],
+      "practice": [
+        "Design a social media platform",
+        "Design a payment gateway"
+      ],
+      "resources": [
+        "ByteByteGo System Design Case Studies",
+        "Gaurav Sen System Design Case Studies"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Design a complex system"
+    },
+    {
+      "day": 15,
+      "topic": "Review and Practice",
+      "focus": "Review and practice all concepts learned so far",
+      "theory": [],
+      "practice": [
+        "LeetCode Random Problems",
+        "HackerRank Random Problems"
+      ],
+      "resources": [
+        "LeetCode",
+        "HackerRank"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 10 random problems"
+    },
+    {
+      "day": 16,
+      "topic": "DSA Review",
+      "focus": "Review all DSA concepts learned so far",
+      "theory": [],
+      "practice": [
+        "LeetCode Random Problems",
+        "HackerRank Random Problems"
+      ],
+      "resources": [
+        "LeetCode",
+        "HackerRank"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 10 random problems"
+    },
+    {
+      "day": 17,
+      "topic": "System Design Review",
+      "focus": "Review all system design concepts learned so far",
+      "theory": [],
+      "practice": [
+        "Design a simple system",
+        "Design a complex system"
+      ],
+      "resources": [
+        "ByteByteGo System Design Playlist",
+        "Gaurav Sen System Design Playlist"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Design a system"
+    },
+    {
+      "day": 18,
+      "topic": "Mini Project",
+      "focus": "Work on a mini project to practice all concepts learned so far",
+      "theory": [],
+      "practice": [
+        "Build a simple chat application",
+        "Build a simple e-commerce platform"
+      ],
+      "resources": [
+        "FreeCodeCamp",
+        "The Odin Project"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "Build a simple application",
+      "checkpoint": "Complete the mini project"
+    },
+    {
+      "day": 19,
+      "topic": "Mini Project",
+      "focus": "Continue working on the mini project",
+      "theory": [],
+      "practice": [
+        "Build a simple chat application",
+        "Build a simple e-commerce platform"
+      ],
+      "resources": [
+        "FreeCodeCamp",
+        "The Odin Project"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "Build a simple application",
+      "checkpoint": "Complete the mini project"
+    },
+    {
+      "day": 20,
+      "topic": "Mini Project",
+      "focus": "Complete the mini project",
+      "theory": [],
+      "practice": [
+        "Build a simple chat application",
+        "Build a simple e-commerce platform"
+      ],
+      "resources": [
+        "FreeCodeCamp",
+        "The Odin Project"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "Build a simple application",
+      "checkpoint": "Complete the mini project"
+    },
+    {
+      "day": 21,
+      "topic": "Review and Practice",
+      "focus": "Review and practice all concepts learned so far",
+      "theory": [],
+      "practice": [
+        "LeetCode Random Problems",
+        "HackerRank Random Problems"
+      ],
+      "resources": [
+        "LeetCode",
+        "HackerRank"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 10 random problems"
+    },
+    {
+      "day": 22,
+      "topic": "DSA Review",
+      "focus": "Review all DSA concepts learned so far",
+      "theory": [],
+      "practice": [
+        "LeetCode Random Problems",
+        "HackerRank Random Problems"
+      ],
+      "resources": [
+        "LeetCode",
+        "HackerRank"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 10 random problems"
+    },
+    {
+      "day": 23,
+      "topic": "System Design Review",
+      "focus": "Review all system design concepts learned so far",
+      "theory": [],
+      "practice": [
+        "Design a simple system",
+        "Design a complex system"
+      ],
+      "resources": [
+        "ByteByteGo System Design Playlist",
+        "Gaurav Sen System Design Playlist"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Design a system"
+    },
+    {
+      "day": 24,
+      "topic": "Mock Interviews",
+      "focus": "Practice mock interviews to improve problem-solving skills",
+      "theory": [],
+      "practice": [
+        "Pramp Mock Interviews",
+        "LeetCode Mock Interviews"
+      ],
+      "resources": [
+        "Pramp",
+        "LeetCode"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Complete 2 mock interviews"
+    },
+    {
+      "day": 25,
+      "topic": "Mock Interviews",
+      "focus": "Continue practicing mock interviews",
+      "theory": [],
+      "practice": [
+        "Pramp Mock Interviews",
+        "LeetCode Mock Interviews"
+      ],
+      "resources": [
+        "Pramp",
+        "LeetCode"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Complete 2 mock interviews"
+    },
+    {
+      "day": 26,
+      "topic": "Mock Interviews",
+      "focus": "Complete mock interviews to improve problem-solving skills",
+      "theory": [],
+      "practice": [
+        "Pramp Mock Interviews",
+        "LeetCode Mock Interviews"
+      ],
+      "resources": [
+        "Pramp",
+        "LeetCode"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Complete 2 mock interviews"
+    },
+    {
+      "day": 27,
+      "topic": "Review and Practice",
+      "focus": "Review and practice all concepts learned so far",
+      "theory": [],
+      "practice": [
+        "LeetCode Random Problems",
+        "HackerRank Random Problems"
+      ],
+      "resources": [
+        "LeetCode",
+        "HackerRank"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 10 random problems"
+    },
+    {
+      "day": 28,
+      "topic": "DSA Review",
+      "focus": "Review all DSA concepts learned so far",
+      "theory": [],
+      "practice": [
+        "LeetCode Random Problems",
+        "HackerRank Random Problems"
+      ],
+      "resources": [
+        "LeetCode",
+        "HackerRank"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 10 random problems"
+    },
+    {
+      "day": 29,
+      "topic": "System Design Review",
+      "focus": "Review all system design concepts learned so far",
+      "theory": [],
+      "practice": [
+        "Design a simple system",
+        "Design a complex system"
+      ],
+      "resources": [
+        "ByteByteGo System Design Playlist",
+        "Gaurav Sen System Design Playlist"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Design a system"
+    },
+    {
+      "day": 30,
+      "topic": "Final Review",
+      "focus": "Review all concepts learned so far and prepare for the final assessment",
+      "theory": [],
+      "practice": [
+        "LeetCode Random Problems",
+        "HackerRank Random Problems"
+      ],
+      "resources": [
+        "LeetCode",
+        "HackerRank"
+      ],
+      "time_estimate": "2 hours",
+      "mini_project": "",
+      "checkpoint": "Solve 10 random problems"
+    }
+  ],
+  "milestones": [
+    {
+      "week": 1,
+      "goal": "Master Arrays and Strings",
+      "assessment": "Solve 15 problems"
+    },
+    {
+      "week": 2,
+      "goal": "Learn LinkedList and Trees",
+      "assessment": "Implement basic data structures"
+    },
+    {
+      "week": 3,
+      "goal": "Learn Graphs and System Design Basics",
+      "assessment": "Design a simple system"
+    },
+    {
+      "week": 4,
+      "goal": "Practice System Design and DSA",
+      "assessment": "Design a complex system and solve 20 problems"
+    }
+  ],
+  "resources_summary": {
+    "primary": [
+      "Striver A2Z DSA Sheet",
+      "NeetCode 150",
+      "GeeksforGeeks"
+    ],
+    "practice": [
+      "LeetCode",
+      "HackerRank",
+      "CodeChef"
+    ],
+    "system_design": [
+      "ByteByteGo YouTube",
+      "Gaurav Sen",
+      "System Design Primer GitHub"
+    ]
+  },
+  "created_at": "2025-11-20T23:18:42.170569",
+  "user_id": "default_user",
+  "target_skills": [
+    "DSA",
+    "System Design"
+  ],
+  "status": "active",
+  "current_day": 1,
+  "progress": []
+}

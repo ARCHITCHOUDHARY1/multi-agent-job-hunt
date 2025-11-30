@@ -1,0 +1,60 @@
+# Render.com Configuration
+services:
+  # FastAPI Backend
+  - type: web
+    name: jobhunt-backend
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt -r requirements-production.txt
+    startCommand: gunicorn src.api:app --workers 2 --worker-class uvicorn.workers.UvicornWorker --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: GROQ_API_KEY
+        sync: false
+      - key: HUGGINGFACE_API_KEY
+        sync: false
+      - key: SERPAPI_KEY
+        sync: false
+      - key: LANGCHAIN_TRACING_V2
+        value: true
+      - key: LANGCHAIN_API_KEY
+        sync: false
+      - key: LANGCHAIN_PROJECT
+        value: jobhunt-system
+    healthCheckPath: /health
+    autoDeploy: true
+
+  # Gradio Frontend
+  - type: web
+    name: jobhunt-frontend
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install gradio requests
+    startCommand: python src/frontend.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: API_URL
+        fromService:
+          type: web
+          name: jobhunt-backend
+          envVarKey: RENDER_EXTERNAL_URL
+    autoDeploy: true
+
+  # Cron Job for Database Updates
+  - type: cron
+    name: jobhunt-db-updater
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/jobs/update_db.py
+    schedule: "0 */6 * * *"  # Every 6 hours
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: SERPAPI_KEY
+        sync: false

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "20251121_141125_570153",
+    "workflow": "job_matching",
+    "agent": "JobMatcher",
+    "severity": "medium",
+    "title": "SerpAPI rate limit exceeded",
+    "description": "Hit API rate limit during job scraping",
+    "error": "RateLimitError: 429 Too Many Requests",
+    "context": {
+      "requests_today": 100,
+      "limit": 100
+    },
+    "resolution": null,
+    "status": "open",
+    "created_at": "2025-11-21T14:11:25.570153",
+    "resolved_at": null,
+    "failure_count": 0
+  },
+  {
+    "id": "20251121_141125_707508",
+    "workflow": "application_generation",
+    "agent": "ApplicationBuilder",
+    "severity": "high",
+    "title": "LLM timeout on cover letter",
+    "description": "Groq LLM timed out after 30 seconds",
+    "error": "TimeoutError: Request timed out",
+    "context": {
+      "timeout_ms": 30000,
+      "model": "llama-3.3-70b"
+    },
+    "resolution": null,
+    "status": "open",
+    "created_at": "2025-11-21T14:11:25.707508",
+    "resolved_at": null,
+    "failure_count": 1
+  },
+  {
+    "id": "20251121_141125_810599",
+    "workflow": "resume_analysis",
+    "agent": "ResumeParser",
+    "severity": "low",
+    "title": "PDF parsing warning",
+    "description": "Could not extract some table data from PDF",
+    "error": null,
+    "context": {
+      "pages": 3,
+      "tables_found": 2
+    },
+    "resolution": null,
+    "status": "open",
+    "created_at": "2025-11-21T14:11:25.810599",
+    "resolved_at": null,
+    "failure_count": 0
+  },
+  {
+    "id": "20251121_141125_912398",
+    "workflow": "job_matching",
+    "agent": "JobMatcher",
+    "severity": "critical",
+    "title": "ChromaDB connection lost",
+    "description": "Lost connection to vector database during search",
+    "error": "ConnectionError: ChromaDB unreachable",
+    "context": {
+      "retry_attempts": 3
+    },
+    "resolution": "Restarted ChromaDB service and reconnected",
+    "status": "resolved",
+    "created_at": "2025-11-21T14:11:25.912398",
+    "resolved_at": "2025-11-21T14:11:25.912398",
+    "failure_count": 0
+  }
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "id": "job_matching_20251121_141124_755002",
+    "agent": "JobMatcher",
+    "workflow": "job_matching",
+    "decision": "Matched 5 jobs with confidence > 80%",
+    "confidence": 0.85,
+    "inputs": {
+      "query": "Python Developer",
+      "min_score": 60
+    },
+    "outputs": {
+      "matched_jobs": 5,
+      "avg_score": 85
+    },
+    "success": true,
+    "duration_ms": 1250.5,
+    "error": null,
+    "timestamp": "2025-11-21T14:11:24.755814",
+    "retry_attempted": false
+  },
+  {
+    "id": "resume_analysis_20251121_141124_957122",
+    "agent": "ResumeAnalyzer",
+    "workflow": "resume_analysis",
+    "decision": "Extracted skills and experience",
+    "confidence": 0.92,
+    "inputs": {
+      "resume_text": "Sample resume..."
+    },
+    "outputs": {
+      "skills": [
+        "Python",
+        "FastAPI"
+      ],
+      "experience_years": 5
+    },
+    "success": true,
+    "duration_ms": 850.3,
+    "error": null,
+    "timestamp": "2025-11-21T14:11:24.957122",
+    "retry_attempted": false
+  },
+  {
+    "id": "job_matching_20251121_141125_158549",
+    "agent": "JobMatcher",
+    "workflow": "job_matching",
+    "decision": "Low quality matches",
+    "confidence": 0.45,
+    "inputs": {
+      "query": "Obscure Technology",
+      "min_score": 60
+    },
+    "outputs": {
+      "matched_jobs": 1,
+      "avg_score": 45
+    },
+    "success": true,
+    "duration_ms": 2100.7,
+    "error": null,
+    "timestamp": "2025-11-21T14:11:25.158549",
+    "retry_attempted": false,
+    "retry_needed": true
+  },
+  {
+    "id": "application_generation_20251121_141125_361401",
+    "agent": "ApplicationBuilder",
+    "workflow": "application_generation",
+    "decision": "Failed to generate cover letter",
+    "confidence": 0.0,
+    "inputs": {
+      "job_title": "Senior Engineer",
+      "company": "TechCorp"
+    },
+    "outputs": null,
+    "success": false,
+    "duration_ms": 500.2,
+    "error": "LLM timeout",
+    "timestamp": "2025-11-21T14:11:25.361401",
+    "retry_attempted": false,
+    "retry_needed": true
+  },
+  {
+    "id": "test_workflow_20251121_141126_105590",
+    "agent": "TestAgent",
+    "workflow": "test_workflow",
+    "decision": "Executed unreliable_function",
+    "confidence": 0.0,
+    "inputs": {
+      "query": "Python jobs"
+    },
+    "outputs": null,
+    "success": false,
+    "duration_ms": 0.0,
+    "error": "Temporary network error",
+    "timestamp": "2025-11-21T14:11:26.105590",
+    "retry_attempted": false,
+    "retry_needed": true
+  },
+  {
+    "id": "test_workflow_20251121_141128_118390",
+    "agent": "TestAgent",
+    "workflow": "test_workflow",
+    "decision": "Executed unreliable_function",
+    "confidence": 0.9,
+    "inputs": {
+      "query": "Python jobs"
+    },
+    "outputs": {
+      "result": "{'result': 'Successfully processed: Python jobs', 'count': 5}"
+    },
+    "success": true,
+    "duration_ms": 0.0,
+    "error": null,
+    "timestamp": "2025-11-21T14:11:28.118390",
+    "retry_attempted": false
+  },
+  {
+    "id": "job_matching_20251121_141128_127878",
+    "agent": "JobMatcher",
+    "workflow": "job_matching",
+    "decision": "Executed low_confidence_function",
+    "confidence": 0.5,
+    "inputs": {
+      "query": "Data Scientist"
+    },
+    "outputs": {
+      "result": "{'result': 'Matched jobs for: Data Scientist', 'confidence': 0.5, 'matches': 3}"
+    },
+    "success": true,
+    "duration_ms": 0.0,
+    "error": null,
+    "timestamp": "2025-11-21T14:11:28.127878",
+    "retry_attempted": false,
+    "retry_needed": false
+  },
+  {
+    "id": "job_matching_20251121_141130_136932",
+    "agent": "JobMatcher",
+    "workflow": "job_matching",
+    "decision": "Executed low_confidence_function",
+    "confidence": 0.9,
+    "inputs": {
+      "query": "Data Scientist"
+    },
+    "outputs": {
+      "result": "{'result': 'Matched jobs for: Data Scientist', 'confidence': 0.9, 'matches': 6}"
+    },
+    "success": true,
+    "duration_ms": 0.0,
+    "error": null,
+    "timestamp": "2025-11-21T14:11:30.136932",
+    "retry_attempted": false
+  }
+]

@@ -1,0 +1,19 @@
+# Frontend Dockerfile
+FROM python:3.11-slim
+
+# Set working directory
+WORKDIR /app
+
+# Install dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir gradio requests httpx websockets
+
+# Copy frontend code
+# Copy frontend code
+COPY frontend/ ./frontend/
+
+# Expose port
+EXPOSE 7860
+
+# Run Gradio
+CMD ["python", "frontend/main_premium.py"]

@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  # FastAPI Backend
+  backend:
+    image: architchy/jobhunt-backend:latest
+    container_name: jobhunt_backend
+    ports:
+      - "8000:8000"
+    environment:
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - SERPAPI_API_KEY=${SERPAPI_KEY}
+      - REDIS_URL=redis://redis:6379
+    depends_on:
+      - redis
+    restart: unless-stopped
+    networks:
+      - jobhunt_network
+
+  # Gradio Frontend
+  frontend:
+    image: architchy/jobhunt-frontend:latest
+    container_name: jobhunt_frontend
+    ports:
+      - "7860:7860"
+    environment:
+      - API_URL=http://backend:8000
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - jobhunt_network
+
+  # Redis
+  redis:
+    image: redis:7-alpine
+    container_name: jobhunt_redis
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+    networks:
+      - jobhunt_network
+
+networks:
+  jobhunt_network:
+    driver: bridge

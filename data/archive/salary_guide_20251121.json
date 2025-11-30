@@ -1,0 +1,32 @@
+{
+  "salary_range": {
+    "minimum": 1500000,
+    "target": 2000000,
+    "maximum": 2500000,
+    "currency": "INR"
+  },
+  "market_data": {
+    "industry_average": "18-22 LPA",
+    "company_range": "15-25 LPA",
+    "percentile_50": 2000000,
+    "percentile_75": 2300000
+  },
+  "negotiation_script": "I'm excited about the opportunity to join TechCorp as a Software Engineer, and I'm looking forward to discussing the compensation package. Based on my research and industry standards, I believe my skills and experience warrant a salary within the range of 15 to 25 LPA.",
+  "talking_points": [
+    "My expertise in Machine Learning, Deep Learning, and Artificial Intelligence can bring significant value to TechCorp's projects and contribute to the company's growth and success.",
+    "My proficiency in a wide range of programming languages, including Python, C++, C, Java, and JavaScript, makes me a versatile candidate who can adapt to various projects and technologies."
+  ],
+  "red_flags": [
+    "Watch out for non-standard or below-market benefits, such as limited health insurance or inadequate paid time off.",
+    "Be careful of overly restrictive contract terms, such as non-compete clauses or excessive notice periods."
+  ],
+  "tactics": [
+    "Tactic 1: Anchor high by stating my target salary range and providing evidence to support it, such as industry standards and market research.",
+    "Tactic 2: Use data to demonstrate my value, such as highlighting my achievements and the impact I can make at TechCorp."
+  ],
+  "sample_responses": {
+    "low_offer": "I appreciate the offer, but I was expecting a salary more in line with industry standards. Based on my research, I believe my skills and experience warrant a salary of at least 18 LPA. Can we discuss possible adjustments to the compensation package?",
+    "fair_offer": "Thank you for the offer. I'm pleased to see that it's within my expected range. However, I'd like to discuss the benefits and perks to ensure they align with my expectations and industry standards.",
+    "counter_offer": "I'm willing to consider a salary of 22 LPA, which is still below my target but reflects the value I can bring to TechCorp. I'd also like to discuss additional benefits, such as a signing bonus or additional paid time off, to offset the difference."
+  }
+}

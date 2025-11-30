@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-11-20T23:28:59.652371",
+  "results": {
+    "phase1": {
+      "status": "failed",
+      "error": "'total_documents'"
+    },
+    "phase2": {
+      "status": "existing",
+      "jobs": 10
+    },
+    "phase3": {
+      "status": "success",
+      "matches": 5,
+      "top_match_score": 90,
+      "gaps": []
+    },
+    "phase4": {
+      "status": "success",
+      "roadmap_days": 30,
+      "skills": [
+        "Data Structures",
+        "Algorithms"
+      ]
+    },
+    "phase5": {
+      "status": "success",
+      "job": "Sr.Python Developer",
+      "company": "DMAIC Academy & Consultancy"
+    }
+  },
+  "final_stats": {
+    "personal_documents": 40,
+    "total_jobs": 10
+  },
+  "success_count": 4,
+  "total_phases": 5
+}
