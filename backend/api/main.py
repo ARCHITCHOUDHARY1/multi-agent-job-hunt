@@ -61,9 +61,9 @@ app = FastAPI(
 # Validate environment on startup
 try:
     validate_on_startup()
-    logger.info("✅ Environment validation passed")
+    logger.info("Environment validation passed")
 except Exception as e:
-    logger.error(f"❌ Environment validation failed: {e}")
+    logger.error(f"Environment validation failed: {e}")
     # We might want to raise here in production, but for now log it
     # raise
 
@@ -72,11 +72,11 @@ register_exception_handlers(app)
 
 # Initialize authentication
 init_auth(settings.secret_key)
-logger.info("✅ Authentication initialized")
+logger.info("Authentication initialized")
 
 # Parse CORS origins from config
 cors_origins = settings.cors_origins.split(",") if settings.cors_origins != "*" else ["*"]
-logger.info(f"🔒 CORS allowed origins: {cors_origins}")
+logger.info(f"CORS allowed origins: {cors_origins}")
 
 # Add CORS middleware
 app.add_middleware(
@@ -142,21 +142,21 @@ app.include_router(tasks.router)
 async def startup_event():
     """Initialize all database connections on startup."""
     try:
-        logger.info("🚀 Starting database initialization...")
+        logger.info("Starting database initialization...")
         await init_databases()
-        logger.info("✅ All databases initialized")
+        logger.info("All databases initialized")
     except Exception as e:
-        logger.error(f"❌ Database initialization failed: {e}")
+        logger.error(f"Database initialization failed: {e}")
 
 @app.on_event("shutdown")
 async def shutdown_event():
     """Close all database connections on shutdown."""
     try:
-        logger.info("🛑 Shutting down databases...")
+        logger.info("Shutting down databases...")
         await close_databases()
-        logger.info("✅ All databases closed")
+        logger.info("All databases closed")
     except Exception as e:
-        logger.error(f"❌ Database shutdown failed: {e}")
+        logger.error(f"Database shutdown failed: {e}")
 
 # ==================== Authentication Endpoints ====================
 

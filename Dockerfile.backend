@@ -24,6 +24,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy application code
 # Copy application code
 COPY backend/ ./backend/
+COPY .env .
 
 
 # Create necessary directories

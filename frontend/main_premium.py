@@ -832,8 +832,7 @@ def build_premium_ui():
                 
                 chatbot = gr.Chatbot(
                     height=500,
-                    show_label=False,
-                    type="messages"
+                    show_label=False
                 )
                 msg = gr.Textbox(
                     label="Your Message",
@@ -890,15 +889,15 @@ def build_premium_ui():
 
 if __name__ == "__main__":
     print("\n" + "="*60)
-    print("  🎨 Starting Premium AI Career Assistant")
+    print("  Starting Premium AI Career Assistant")
     print("="*60)
-    print("\n✨ Features:")
+    print("\nFeatures:")
     print("   • Modern premium dark theme")
     print("   • Smooth animations & transitions")  
     print("   • Intelligent job matching")
     print("   • AI-powered career coaching")
     print("   • Resume analysis & optimization")
-    print("\n🌐 Access UI at: http://localhost:7860")
+    print("\nAccess UI at: http://localhost:7860")
     print("="*60 + "\n")
     
     app = build_premium_ui()
